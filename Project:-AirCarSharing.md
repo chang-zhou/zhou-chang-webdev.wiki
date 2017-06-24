@@ -2,6 +2,8 @@ Imaging you are going to another city for vacation with your family, and you cho
 
 AirCarSharing.com provides a solution for sharing cars that are temparorily not in use. Consider AirCarSharing.com as the Airbnb for cars. Car owners can register their cars on the website for rental and get paid. Other customers can search the website to rent cars at a lower price than from car rental companies.
 
+This project will use Bing Map API.
+
 ### Potential domain objects:
 	(1) User profile -- contains user info, including names and contact info, car info, etc.
 	(2) Car rentals -- all registered cars available for rent.

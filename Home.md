@@ -4,8 +4,8 @@ I am a Master student of Computer Science at Northeastern University in Boston. 
 
 This repository is for the course CS5610 Web Development. Here are some links to the project website and source code:
 
-Link to Heroku environment: https://webdev-2017-cs5610.herokuapp.com/
+Link to Heroku environment: https://webdev-2017-cs5610.herokuapp.com
 
-Link to project: to be updated.
+Link to project: https://carsharewebsite.herokuapp.com
 
-Link to assignment: to be updated.
+Link to assignment: https://webdev-2017-cs5610.herokuapp.com
